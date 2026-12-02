@@ -1,19 +1,5 @@
 [
   {
-    "title": "Assistant Manager",
-    "company": "Apar Cable Sales And Marketing",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Sales of Cables & Wires under B2B Channel Achieve sales target & Generate revenue Customer engagement Builder & Industries' business focus Increase customer reach Channel development",
-    "link": "https://www.adzuna.in/details/5954470862?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-11-05T21:43:36Z",
-    "category": "marketing",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "apar_cable_sales_and__assistant_manager"
-  },
-  {
     "title": "Copywriter",
     "company": "Sunpan",
     "location": "New Delhi",
@@ -5390,6 +5376,34 @@
     "_id": "autozone__sap_abap"
   },
   {
+    "title": "Golang Python Developereloper",
+    "company": "Zigram",
+    "location": "Gurugram, Haryana",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "We’re Hiring | Senior Backend Developer – Golang & Python | ZIGRAM\n\nZIGRAM is looking for an experienced Backend Developer to join our Engineering team and contribute to the design, development and im",
+    "link": "https://in.linkedin.com/jobs/view/golang-python-developer-at-zigram-4496269895",
+    "posted_date": "2026-12-01T09:00:00.000Z",
+    "category": "it",
+    "source": "jsearch",
+    "_score": 20,
+    "_id": "zigram__golang_python_developereloper"
+  },
+  {
+    "title": "Scientific Sales Executive",
+    "company": "Sanofi Group",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "New Delhi Full time R2880524 Job title: Scientific Sales Executive Delhi _About the job_ _Our Team:_ _The_ _Scientific Sales Executive_ _is responsible for promoting pharmaceutical products to healthc",
+    "link": "https://www.adzuna.in/details/5982439443?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-11-29T12:44:23Z",
+    "category": "it",
+    "source": "adzuna",
+    "_score": 15,
+    "_id": "sanofi_group__scientific_sales_executive"
+  },
+  {
     "title": "Public Policy Communications",
     "company": "Kuku Fm",
     "location": "New Delhi",
@@ -5404,18 +5418,18 @@
     "_id": "kuku_fm__public_policy_communications"
   },
   {
-    "title": "Golang Python Developereloper",
-    "company": "Zigram",
-    "location": "Gurugram, Haryana",
+    "title": "Domain Consultant",
+    "company": "Palo Alto Networks",
+    "location": "New Delhi",
     "salary": "",
     "experience": "Open to all",
-    "description": "We’re Hiring | Senior Backend Developer – Golang & Python | ZIGRAM\n\nZIGRAM is looking for an experienced Backend Developer to join our Engineering team and contribute to the design, development and im",
-    "link": "https://in.linkedin.com/jobs/view/golang-python-developer-at-zigram-4496269895",
-    "posted_date": "2026-12-01T09:00:00.000Z",
+    "description": "Our Mission At Palo Alto Networks®, we're united by a shared mission-to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cuttin",
+    "link": "https://www.adzuna.in/details/5985835604?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-02T12:48:22Z",
     "category": "it",
-    "source": "jsearch",
+    "source": "adzuna",
     "_score": 20,
-    "_id": "zigram__golang_python_developereloper"
+    "_id": "palo_alto_networks__domain_consultant"
   },
   {
     "title": "Surgical Gastroenterologist",
@@ -5522,7 +5536,7 @@
     "salary": "",
     "experience": "Open to all",
     "description": "This job is with Clifford Chance, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. The role T",
-    "link": "https://www.adzuna.in/land/ad/5984344999?se=ih8DSB_u8RGTPshBeuvjLQ&utm_medium=api&utm_source=8f0f2e3e&v=66AC9C5AC475012EF9A3C4364703E6C20D0941E4",
+    "link": "https://www.adzuna.in/land/ad/5984344999?se=mu_nKkDu8RGKE5JmRzj10A&utm_medium=api&utm_source=8f0f2e3e&v=66AC9C5AC475012EF9A3C4364703E6C20D0941E4",
     "posted_date": "2026-12-01T14:57:13Z",
     "category": "it",
     "source": "adzuna",
@@ -5584,19 +5598,5 @@
     "source": "adzuna",
     "_score": 15,
     "_id": "marriott__assistant_manager"
-  },
-  {
-    "title": "Scientific Sales Executive",
-    "company": "Sanofi Group",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "New Delhi Full time R2880524 Job title: Scientific Sales Executive Delhi _About the job_ _Our Team:_ _The_ _Scientific Sales Executive_ _is responsible for promoting pharmaceutical products to healthc",
-    "link": "https://www.adzuna.in/details/5982439443?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-11-29T12:44:23Z",
-    "category": "it",
-    "source": "adzuna",
-    "_score": 15,
-    "_id": "sanofi_group__scientific_sales_executive"
   }
 ]
