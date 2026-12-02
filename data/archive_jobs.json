@@ -1,20 +1,5 @@
 [
   {
-    "title": "Brand Sales Specialist",
-    "company": "Ibm",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Introduction At IBM Global Sales, we bring together innovation, collaboration, and expertise to help clients solve their most complex business challenges. Working across industries and geographies, yo",
-    "link": "https://www.adzuna.in/details/5678680940?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-03-26T06:33:07Z",
-    "category": "it",
-    "source": "adzuna",
-    "_score": 40,
-    "_id": "ibm__brand_sales_specialist",
-    "posted_on_site": "2026-03-26"
-  },
-  {
     "title": "Field Cto",
     "company": "Ibm",
     "location": "New Delhi",
@@ -14997,6 +14982,21 @@
     "source": "adzuna",
     "_score": 60,
     "_id": "kuku_fm__public_policy_communications",
+    "posted_on_site": "2026-12-02"
+  },
+  {
+    "title": "Front Desk Executive",
+    "company": "Beyond Border Consultants",
+    "location": "New Delhi",
+    "salary": "Rs.1.8L-Rs.3.0L/yr",
+    "experience": "Open to all",
+    "description": "About the Opportunity A dynamic fitness & wellness consultancy operating across India, we help upscale gym chains, boutique studios, and wellness centers optimize their front-line operations. Our clie",
+    "link": "https://www.adzuna.in/details/5985679691?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-02T09:39:55Z",
+    "category": "marketing",
+    "source": "adzuna",
+    "_score": 90,
+    "_id": "beyond_border_consul__front_desk_executive",
     "posted_on_site": "2026-12-02"
   }
 ]
