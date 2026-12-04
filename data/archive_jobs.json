@@ -1,20 +1,5 @@
 [
   {
-    "title": "Telecaller Outbound",
-    "company": "Terrier Security Services",
-    "location": "New Delhi",
-    "salary": "Rs.0.1L-Rs.0.1L/yr",
-    "experience": "Open to all",
-    "description": "Globenex Services Verified Telecaller Outbound ₹10000 - ₹15000 / Monthly Location Tilak nagar, Delhi, Delhi Experience Required Fresher Education Required 10th Standard / SSLC Gender Both Work mode Fu",
-    "link": "https://www.adzuna.in/details/5680120322?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-03-27T13:40:46Z",
-    "category": "marketing",
-    "source": "adzuna",
-    "_score": 60,
-    "_id": "terrier_security_ser__telecaller_outbound",
-    "posted_on_site": "2026-03-27"
-  },
-  {
     "title": "Key Account Manager Online Business",
     "company": "7 Bazaari",
     "location": "New Delhi",
@@ -14998,5 +14983,20 @@
     "_score": 20,
     "_id": "ujjivan_small_financ__management_trainee",
     "posted_on_site": "2026-12-03"
+  },
+  {
+    "title": "Lead Data Warehouse Engineerineer",
+    "company": "Fairmoney",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "FairMoney is a pioneering mobile banking institution specializing in extending credit to emerging markets. Established in 2017, the company currently operates primarily within Nigeria, and it has secu",
+    "link": "https://www.adzuna.in/details/5989549996?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-04T18:18:35Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 50,
+    "_id": "fairmoney__lead_data_warehouse_engineerin",
+    "posted_on_site": "2026-12-04"
   }
 ]
