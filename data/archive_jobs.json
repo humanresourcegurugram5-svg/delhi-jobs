@@ -15,21 +15,6 @@
     "posted_on_site": "2026-04-02"
   },
   {
-    "title": "Finance Manager",
-    "company": "Beyond Border Consultants",
-    "location": "New Delhi",
-    "salary": "Rs.3.6L-Rs.6.0L/yr",
-    "experience": "Open to all",
-    "description": "A leader in professional services and corporate finance advisory, operating across cross-border compliance, taxation and financial management for Indian and international clients. The role sits within",
-    "link": "https://www.adzuna.in/details/5686492570?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-04-02T05:24:44Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 90,
-    "_id": "beyond_border_consul__finance_manager",
-    "posted_on_site": "2026-04-02"
-  },
-  {
     "title": "Area Manager, Fc- Opearions",
     "company": "Amazon",
     "location": "New Delhi",
@@ -14998,5 +14983,20 @@
     "_score": 60,
     "_id": "recex__accountant",
     "posted_on_site": "2026-12-10"
+  },
+  {
+    "title": "Accountant",
+    "company": "Recex",
+    "location": "New Delhi",
+    "salary": "Rs.30.0L-Rs.36.0L/yr",
+    "experience": "Open to all",
+    "description": "Job Description: *Position: Accountant* *Location: Daryaganj, New Delhi *Experience* : Fresher or Minimum 6 Months *Education Qualification:* B.Com from a Regular College of Delhi University only *Job",
+    "link": "https://www.adzuna.in/details/5996269136?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-09T22:29:44Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 60,
+    "_id": "recex__accountant",
+    "posted_on_site": "2026-12-11"
   }
 ]
