@@ -5390,6 +5390,20 @@
     "_id": "marriott_hotels_reso__associate_director_of_sales"
   },
   {
+    "title": "Vice President, Treasures Private Cli...",
+    "company": "Dbs Bank",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Business Function As the leading bank in Asia, DBS Consumer Banking Group is in a unique position to help our customers realize their dreams and ambitions across 500 branches across the country. As a",
+    "link": "https://www.adzuna.in/details/6011423691?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-19T22:36:02Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 20,
+    "_id": "dbs_bank__vice_president__treasures_priv"
+  },
+  {
     "title": "For Accountant",
     "company": "Recex",
     "location": "New Delhi",
@@ -5474,6 +5488,20 @@
     "_id": "royal_society_of_che__corporate_business_developerel"
   },
   {
+    "title": "Assistant Manager Reservation",
+    "company": "Accorhotel",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Job Description JOB PURPOSE Conducts daily inventory controls to release rooms, extend cut-offs and adjusts availability as determined in the sales contracts, group pick-up meetings, or as determined",
+    "link": "https://www.adzuna.in/details/6015937723?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-21T19:44:02Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 20,
+    "_id": "accorhotel__assistant_manager_reservation"
+  },
+  {
     "title": "Senior Leader",
     "company": "Akmv Consultants",
     "location": "New Delhi",
@@ -5486,20 +5514,6 @@
     "source": "adzuna",
     "_score": 20,
     "_id": "akmv_consultants__senior_leader"
-  },
-  {
-    "title": "Assistant Manager Reservation",
-    "company": "Accorhotel",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Company Description Job Description JOB PURPOSE Conducts daily inventory controls to release rooms, extend cut-offs and adjusts availability as determined in the sales contracts, group pick-up meeting",
-    "link": "https://www.adzuna.in/details/6015849528?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-21T18:25:30Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "accorhotel__assistant_manager_reservation"
   },
   {
     "title": "Vice President",
@@ -5584,19 +5598,5 @@
     "source": "adzuna",
     "_score": 20,
     "_id": "arup__transmission_distribution_lead"
-  },
-  {
-    "title": "Vice President, Treasures Private Cli...",
-    "company": "Dbs Bank",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Business Function As the leading bank in Asia, DBS Consumer Banking Group is in a unique position to help our customers realize their dreams and ambitions across 500 branches across the country. As a",
-    "link": "https://www.adzuna.in/details/6011423691?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-19T22:36:02Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "dbs_bank__vice_president__treasures_priv"
   }
 ]
