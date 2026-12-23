@@ -1,19 +1,5 @@
 [
   {
-    "title": "Program Management, Powering Opportun...",
-    "company": "Arthan",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "About the Role As a Senior Associate – Program Management , you will play a key role in driving the execution and operational management of programs within the renewable energy and energy access ecosy",
-    "link": "https://www.adzuna.in/details/5987609010?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-03T15:35:55Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "arthan__program_management__powering_o"
-  },
-  {
     "title": "Head Of Fundraising",
     "company": "Arthan",
     "location": "New Delhi",
@@ -5404,6 +5390,20 @@
     "_id": "kotak_mahindra_bank__relationship_manager_mid_marke"
   },
   {
+    "title": "Senior Consultant",
+    "company": "Red Hat",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Hybrid New Delhi Mumbai Pune Bangalore - Carina Full time R-060236 About the Job: The individual will work closely with enterprise architecture, infrastructure, security, data and application teams to",
+    "link": "https://www.adzuna.in/details/6017994512?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-23T12:51:16Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 20,
+    "_id": "red_hat__senior_consultant"
+  },
+  {
     "title": "Officer",
     "company": "United Nations Development Pr...",
     "location": "New Delhi",
@@ -5558,6 +5558,20 @@
     "_id": "kotak_mahindra_bank__relationship_manager_commercia"
   },
   {
+    "title": "Sales Manager",
+    "company": "Accorhotel",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Job Description JOB PURPOSE Within the framework of the ACCOR sales policy, manage and implement sales and distribution strategy in his hotel in order to increase the total sales volume and ACCOR Mark",
+    "link": "https://www.adzuna.in/details/6018435346?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-23T19:31:55Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 20,
+    "_id": "accorhotel__sales_manager"
+  },
+  {
     "title": "Chef De Cuisine",
     "company": "Accorhotel",
     "location": "New Delhi",
@@ -5584,19 +5598,5 @@
     "source": "adzuna",
     "_score": 20,
     "_id": "marriott__executive_sous_chef"
-  },
-  {
-    "title": "Senior Consultant",
-    "company": "Red Hat",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Hybrid New Delhi Mumbai Pune Bangalore - Carina Full time R-060236 About the Job: The individual will work closely with enterprise architecture, infrastructure, security, data and application teams to",
-    "link": "https://www.adzuna.in/details/6017994512?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-23T12:51:16Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "red_hat__senior_consultant"
   }
 ]
