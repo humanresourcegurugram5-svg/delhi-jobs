@@ -1,19 +1,5 @@
 [
   {
-    "title": "Director",
-    "company": "Aplyd",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Level: L7 (Director grade) Location: Delhi, with travel of 30 to 40 percent, mostly to Sri Lanka and the Maldives Reports to: Project Director, AI-ACES Programme (Nakul Jain, CEO, APLYD) Works with: L",
-    "link": "https://www.adzuna.in/details/5992571732?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-06T22:35:37Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 15,
-    "_id": "aplyd__director"
-  },
-  {
     "title": "State Capacity Lead, India",
     "company": "Idinsight",
     "location": "New Delhi",
@@ -5411,11 +5397,25 @@
     "experience": "Open to all",
     "description": "About the job\n\nFirm: Suraj Garg & Associates, Chartered Accountants\n\nAbout the Role\n\nWe are looking for enthusiastic and dedicated candidates who are eager to gain practical exposure in the areas of A",
     "link": "https://in.linkedin.com/jobs/view/ca-article-assistants-%E2%80%93-both-groups-cleared-at-suraj-garg-and-associates-chartered-accountants-4505546937",
-    "posted_date": "2026-12-28T07:00:00.000Z",
+    "posted_date": "2026-12-28T08:00:00.000Z",
     "category": "finance",
     "source": "jsearch",
     "_score": 20,
     "_id": "suraj_garg_and_assoc__ca_article_assistants___both_g"
+  },
+  {
+    "title": "Financial Controller Financial Reporting",
+    "company": "Accountables.Com",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Accountables.com is hiring a Financial Controller in New Delhi to lead financial reporting. Responsibilities: Own financial reporting and month-end close for UK, US, and India clients. Oversee client",
+    "link": "https://www.shine.com/jobs/financial-controller-financial-reporting/accountablescom/20496037",
+    "posted_date": "2026-12-28T13:00:00.000Z",
+    "category": "finance",
+    "source": "jsearch",
+    "_score": 20,
+    "_id": "accountables_com__financial_controller_financial"
   },
   {
     "title": "Fitness Instructor",
