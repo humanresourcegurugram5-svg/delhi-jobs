@@ -5376,20 +5376,6 @@
     "_id": "propkarmaa__sales"
   },
   {
-    "title": "Senior Territory Manager, Eyecare",
-    "company": "Abbvie",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "Job Description Deliver sales performance, brand KPIs, financial targets, marketing objectives, etc. in order to meet or exceed on those objectives. Create precall plan using SMART objectives and exec",
-    "link": "https://www.adzuna.in/details/6023788951?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-12-29T01:40:28Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "abbvie__senior_territory_manager__eyec"
-  },
-  {
     "title": "Fitness Instructor",
     "company": "Accorhotel",
     "location": "New Delhi",
@@ -5402,6 +5388,20 @@
     "source": "adzuna",
     "_score": 20,
     "_id": "accorhotel__fitness_instructor"
+  },
+  {
+    "title": "Fitness Instructor",
+    "company": "Pullman",
+    "location": "New Delhi",
+    "salary": "",
+    "experience": "Open to all",
+    "description": "Job Description KEY OPERATIONAL RESPONSIBILITIES Manage the fitness centre's financial operations, including budget preparation, revenue enhancement, and expense control Oversee and maintain the facil",
+    "link": "https://www.adzuna.in/details/6023788950?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-29T01:40:28Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 20,
+    "_id": "pullman__fitness_instructor"
   },
   {
     "title": "Cluster Manager North",
@@ -5586,17 +5586,17 @@
     "_id": "shree_shakti_venture__senior_accounts_executive"
   },
   {
-    "title": "Fitness Instructor",
-    "company": "Pullman",
+    "title": "Senior Territory Manager, Eyecare",
+    "company": "Abbvie",
     "location": "New Delhi",
     "salary": "",
     "experience": "Open to all",
-    "description": "Job Description KEY OPERATIONAL RESPONSIBILITIES Manage the fitness centre's financial operations, including budget preparation, revenue enhancement, and expense control Oversee and maintain the facil",
-    "link": "https://www.adzuna.in/details/6023788950?utm_medium=api&utm_source=8f0f2e3e",
+    "description": "Job Description Deliver sales performance, brand KPIs, financial targets, marketing objectives, etc. in order to meet or exceed on those objectives. Create precall plan using SMART objectives and exec",
+    "link": "https://www.adzuna.in/details/6023788951?utm_medium=api&utm_source=8f0f2e3e",
     "posted_date": "2026-12-29T01:40:28Z",
     "category": "finance",
     "source": "adzuna",
     "_score": 20,
-    "_id": "pullman__fitness_instructor"
+    "_id": "abbvie__senior_territory_manager__eyec"
   }
 ]
