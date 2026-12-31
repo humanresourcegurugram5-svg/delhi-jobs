@@ -1,20 +1,5 @@
 [
   {
-    "title": "Fashion Advisor",
-    "company": "Chanel",
-    "location": "New Delhi",
-    "salary": "",
-    "experience": "Open to all",
-    "description": "CHANEL is a world leader in creating, manufacturing and distributing luxury products, including Ready-to-Wear, Accessories, Fragrances, Makeup, Skincare, Jewelry, and Watches. Founded by Gabrielle CHA",
-    "link": "https://www.adzuna.in/land/ad/5708303177?se=lp_RCDY_8RGkOrqhmpNmcA&utm_medium=api&utm_source=8f0f2e3e&v=6F5E5A1552DE9E3622755508DAC8CE493858318D",
-    "posted_date": "2026-04-23T17:46:59Z",
-    "category": "finance",
-    "source": "adzuna",
-    "_score": 20,
-    "_id": "chanel__fashion_advisor",
-    "posted_on_site": "2026-04-23"
-  },
-  {
     "title": "It Officer",
     "company": "Duranta Infotech",
     "location": "New Delhi",
@@ -14968,6 +14953,21 @@
     "_score": 60,
     "_id": "mitr_hr__offline_sales_lead",
     "posted_on_site": "2026-12-30"
+  },
+  {
+    "title": "Cluster Manager North",
+    "company": "Syncup",
+    "location": "New Delhi",
+    "salary": "Rs.10.5L-Rs.11.0L/yr",
+    "experience": "Open to all",
+    "description": "ROLE PURPOSE To drive retail business growth across the region by achieving sales and profitability targets, ensuring effective store operations, building high-performing teams and delivering a consis",
+    "link": "https://www.adzuna.in/details/6026063350?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2026-12-31T10:00:50Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 60,
+    "_id": "syncup__cluster_manager_north",
+    "posted_on_site": "2026-12-31"
   },
   {
     "title": "Cluster Manager North",
