@@ -1,20 +1,5 @@
 [
   {
-    "title": "It Officer",
-    "company": "Duranta Infotech",
-    "location": "New Delhi",
-    "salary": "Rs.35.0L-Rs.45.0L/yr",
-    "experience": "Open to all",
-    "description": "IT Officer ( The candidate will be based in Ghana ) Responsibilities 1. ERP (Navision and Business Central) : · Ensuring that all necessary data procedures for the smooth running of the Navision Softw",
-    "link": "https://www.adzuna.in/details/5708819598?utm_medium=api&utm_source=8f0f2e3e",
-    "posted_date": "2026-04-24T05:51:25Z",
-    "category": "it",
-    "source": "adzuna",
-    "_score": 60,
-    "_id": "duranta_infotech__it_officer",
-    "posted_on_site": "2026-04-24"
-  },
-  {
     "title": "Analyst",
     "company": "Scout Incorporation",
     "location": "New Delhi",
@@ -14998,5 +14983,20 @@
     "_score": 60,
     "_id": "syncup__cluster_manager_north",
     "posted_on_site": "2026-12-31"
+  },
+  {
+    "title": "Business Developerelopment Manager , ...",
+    "company": "Atharv Consultings",
+    "location": "New Delhi",
+    "salary": "Rs.4.8L-Rs.6.0L/yr",
+    "experience": "Open to all",
+    "description": "Immediate joiners only. New batch starts 1 December 2026 Who we are looking for 2 to 8 years of experience in target-based sales: banking, loans, credit cards, NBFCs, insurance, financial products, or",
+    "link": "https://www.adzuna.in/details/6027141782?utm_medium=api&utm_source=8f0f2e3e",
+    "posted_date": "2027-01-01T09:55:09Z",
+    "category": "finance",
+    "source": "adzuna",
+    "_score": 60,
+    "_id": "atharv_consultings__business_developerelopment_man",
+    "posted_on_site": "2027-01-01"
   }
 ]
